@@ -7,15 +7,15 @@
 
 ---
 
-## 🎯 Sobre o Projeto
-Este repositório reúne a documentação, as consultas SQL e a resolução completa da lista de exercícios desenvolvidas durante a **Aula 03** da trilha **Nerd Data Lab (Amazing Data IA Lab)**. O objetivo principal é aplicar consultas relacionais no banco de dados `cafe_tambau` (utilizando PostgreSQL via DBeaver) para responder a perguntas reais de negócio sobre operação, logística, marketing, faturamento e lucratividade.
+## 🎯 Sobre o repositório
+Este repositório reúne as consultas SQL e a resolução completa da lista de exercícios desenvolvidas durante a **Aula 03** da trilha **Nerd Data Lab (Amazing Data IA Lab)**. O objetivo principal é aplicar consultas relacionais no banco de dados `cafe_tambau` (utilizando PostgreSQL via DBeaver) para responder a perguntas reais de negócio sobre operação, logística, marketing, faturamento e lucratividade.
 
 ## 📂 Estrutura do Repositório
 ```text
 📁 nerd-data-lab-aula03
  ├── 🗄️ Lista_de_exercicios_SQL_Aula03.pdf   # Enunciados e dicas das 8 questões de negócio
  ├── 💻 resolucao_aula03_cafe_tambau.sql     # Script SQL com todas as consultas comentadas
- └── 📄 README.md                            # Documentação do projeto, consultas e resultados
+ └── 📄 README.md                            # Documentação do exercício, consultas e resultados
 ```
 
 ---
