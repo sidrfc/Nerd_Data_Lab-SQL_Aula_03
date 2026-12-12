@@ -223,4 +223,4 @@ WHERE p.pedido IS NULL;
 ## 🛠️ Tecnologias Utilizadas
 * **PostgreSQL:** Sistema gerenciador de banco de dados relacional.
 * **DBeaver:** Cliente SQL para escrita, execução e validação das queries.
-* **Git & GitHub:** Versionamento do script `.sql` e documentação do projeto.[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span)[span_2](start_span)[span_2](end_span)
+* **Git & GitHub:** Versionamento do script `.sql` e documentação do exercício.
